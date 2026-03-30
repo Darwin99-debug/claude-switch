@@ -19,7 +19,7 @@ If you use Claude Code with multiple accounts (personal, work, lab, client), swi
 ### 1. Download the script
 
 ```bash
-curl -o ~/claude-switch.sh https://raw.githubusercontent.com/YOUR_USERNAME/claude-switch/main/claude-switch.sh
+curl -o ~/claude-switch.sh https://raw.githubusercontent.com/Darwin99-debug/claude-switch/main/claude-switch.sh
 chmod +x ~/claude-switch.sh
 ```
 
